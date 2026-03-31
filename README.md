@@ -656,13 +656,13 @@ The Output Stars are related to the native’s creativity, expressiveness, and f
 
 比劫星与命主的同辈、朋友、兄弟姐妹相关，象征命主与他人之间的竞争或合作关系。
 
-* 比肩：比肩是阴阳同性相同产生的，象征命主自身的独立性和竞争力，代表兄弟姐妹、朋友或同事。比肩为喜用时，命主个性独立，能够自立自强，适合在团队中与他人合作。比肩过旺时，命主可能与兄弟姐妹或同事之间产生竞争，甚至发生冲突。
-* 劫财：劫财是阴阳异性相同产生的，象征命主在生活中与他人争夺资源或利益的情况。劫财为喜用时，命主具有强烈的行动力和领导能力，能够在竞争中脱颖而出；但劫财过旺时，命主可能自私自利，甚至有破财的风险。
+* 比肩：比肩是阴阳同性相同产生的，象征命主自身的独立性和竞争力，代表同性兄弟姐妹、可靠朋友或同事。比肩为喜用时，命主个性独立、自立自强，适合团队合作；比肩过旺时，可能因同辈竞争或利益分配，与兄弟姐妹、朋友产生冲突。
+* 劫财：劫财是阴阳异性相同产生的，象征命主在生活中与他人争夺资源或利益的情况，常代表异性兄弟姐妹、利益型朋友或竞争伙伴。劫财为喜用时，命主具有强烈的行动力和领导能力，能够在竞争中脱颖而出；但劫财过旺时，命主易自私、冲动，或因兄弟姐妹、朋友关系而破财、反目。
 
 The Companion Stars are associated with the native’s peers, friends, and siblings, symbolizing competition or cooperation with others.
 
-* Direct Companion: Arising from interaction with the same element and polarity, symbolizing the native’s independence and competitiveness, representing siblings, friends, or colleagues. When favorable, the native is independent, self-reliant, and thrives in collaborative team settings. However, if excessive, it may result in conflicts with siblings or peers due to rivalry.
-* Rob Wealth: Arising from interaction with the same element but opposite polarity, symbolizing situations where the native competes with others for resources or benefits. When favorable, the native possesses strong initiative and leadership, excelling in competitive environments. However, if excessive, the native may become self-serving or face financial losses due to competition.
+* Direct Companion: Arising from interaction with the same element and polarity, symbolizing the native’s independence and competitiveness, representing same-gender siblings, reliable friends, or colleagues. When favorable, the native is independent, self-reliant, and thrives in collaborative team settings. However, if excessive, it may result in conflicts with siblings, friends, or peers due to rivalry or competition over interests.
+* Rob Wealth: Arising from interaction with the same element but opposite polarity, symbolizing situations where the native competes with others for resources or benefits. It often represents opposite-gender siblings, interest-based friends, or competitive partners. When favorable, the native possesses strong initiative and leadership, excelling in competitive environments. However, if excessive, the native may become self-serving, impulsive, or experience financial losses and strained relationships due to siblings or friends.
 
 ### 1.6 十神生克的基础逻辑
 
